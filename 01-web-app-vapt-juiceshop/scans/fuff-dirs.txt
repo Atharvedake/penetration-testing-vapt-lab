@@ -1,0 +1,24 @@
+# FFUF Report
+
+  Command line : `ffuf -u http://127.0.0.1:3000/FUZZ -w /usr/share/wordlists/dirb/common.txt -fs 9984 -o /home/thunder/Documents/Penetration Tester/01-web-app-vapt-juiceshop/scans/fuff-dirs.txt -of md`
+  Time: 2026-12-06T02:00:54&#43;05:30
+
+  | FUZZ | URL | Redirectlocation | Position | Status Code | Content Length | Content Words | Content Lines | Content Type | Duration | ResultFile | ScraperData | Ffufhash
+  | :- | :-- | :--------------- | :---- | :------- | :---------- | :------------- | :------------ | :--------- | :----------- | :------------ | :-------- |
+  | api | http://127.0.0.1:3000/api |  | 428 | 500 | 2408 | 210 | 50 | text/html; charset=utf-8 | 44.209128ms |  |  | 23d311ac
+  | apis | http://127.0.0.1:3000/apis |  | 429 | 500 | 2410 | 210 | 50 | text/html; charset=utf-8 | 44.148529ms |  |  | 23d311ad
+  | assets | http://127.0.0.1:3000/assets | /assets/ | 499 | 301 | 156 | 6 | 11 | text/html; charset=UTF-8 | 37.258557ms |  |  | 23d311f3
+  | ftp | http://127.0.0.1:3000/ftp |  | 1712 | 200 | 11327 | 1579 | 358 | text/html; charset=utf-8 | 181.565028ms |  |  | 23d316b0
+  | media | http://127.0.0.1:3000/media | /media/ | 2473 | 301 | 155 | 6 | 11 | text/html; charset=UTF-8 | 25.619385ms |  |  | 23d319a9
+  | profile | http://127.0.0.1:3000/profile |  | 3160 | 500 | 1043 | 153 | 50 | text/html; charset=utf-8 | 88.180084ms |  |  | 23d31c58
+  | promotion | http://127.0.0.1:3000/promotion |  | 3177 | 200 | 5863 | 536 | 180 | text/html; charset=utf-8 | 152.083765ms |  |  | 23d31c69
+  | redirect | http://127.0.0.1:3000/redirect |  | 3323 | 500 | 2531 | 219 | 50 | text/html; charset=utf-8 | 75.181115ms |  |  | 23d31cfb
+  | robots.txt | http://127.0.0.1:3000/robots.txt |  | 3436 | 200 | 28 | 3 | 2 | text/plain; charset=utf-8 | 58.056414ms |  |  | 23d31d6c
+  | rest | http://127.0.0.1:3000/rest |  | 3408 | 500 | 2410 | 210 | 50 | text/html; charset=utf-8 | 21.534369ms |  |  | 23d31d50
+  | restaurants | http://127.0.0.1:3000/restaurants |  | 3409 | 500 | 2424 | 210 | 50 | text/html; charset=utf-8 | 20.926906ms |  |  | 23d31d51
+  | restore | http://127.0.0.1:3000/restore |  | 3410 | 500 | 2416 | 210 | 50 | text/html; charset=utf-8 | 20.84446ms |  |  | 23d31d52
+  | restored | http://127.0.0.1:3000/restored |  | 3411 | 500 | 2418 | 210 | 50 | text/html; charset=utf-8 | 21.037746ms |  |  | 23d31d53
+  | restricted | http://127.0.0.1:3000/restricted |  | 3412 | 500 | 2422 | 210 | 50 | text/html; charset=utf-8 | 20.835487ms |  |  | 23d31d54
+  | video | http://127.0.0.1:3000/video |  | 4297 | 200 | 2232676 | 10256 | 8773 | video/mp4 | 62.889113ms |  |  | 23d3110c9
+  | Video | http://127.0.0.1:3000/Video |  | 4298 | 200 | 2232676 | 10256 | 8773 | video/mp4 | 62.650491ms |  |  | 23d3110ca
+  

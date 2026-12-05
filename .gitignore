@@ -1,0 +1,21 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Large binary / VM files (never commit VMs or ISOs to GitHub)
+*.ova
+*.ovf
+*.vmdk
+*.vdi
+*.iso
+*.qcow2
+
+# Temporary tool dumps & sensitive local artifacts
+*.burp
+*.sqlite
+__pycache__/
+*.pyc
+.env
