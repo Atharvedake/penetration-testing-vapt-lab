@@ -30,7 +30,7 @@ An isolated, authorized offensive security and Vulnerability Assessment & Penetr
 | :--- | :--- | :--- | :--- |
 | 01 | [Web Application VAPT (OWASP Juice Shop)](./01-web-app-vapt-juiceshop/README.md) | OWASP WSTG, Nmap, FFUF, Burp Suite, SQLi, XSS, Broken Access Control, Formal VAPT Report | ✅ Completed |
 | 02 | [Network & Linux Infrastructure Pentest](./02-network-infra-pentest/README.md) | PTES, Nmap, Service Enumeration, CVE Validation, Network VAPT Report | ✅ Completed |
-| 03 | [REST API Security Assessment (OWASP API Top 10)](./03-api-security-testing/README.md) | BOLA/IDOR, JWT & Auth Testing, Mass Assignment, Burp Repeater, Python PoC | ⏳ Planned |
+| 03 | [REST API Security Assessment (OWASP API Top 10)](./03-api-security-testing/README.md) | BOLA/IDOR, JWT & Auth Testing, Mass Assignment, Rate Limiting, Formal API Report | ✅ Completed |
 | 04 | [Container & Secure Code Audit (DevSecOps)](./04-container-devsecops-audit/README.md) | Trivy, Semgrep SAST, Dockerfile Hardening, Before/After Remediation | ⏳ Planned |
 | 05 | [Offensive Recon & Triage Automation](./05-pentest-automation-tooling/README.md) | Python / Bash Automated Recon, Security Header & TLS Audit Tooling | ⏳ Planned |
 
